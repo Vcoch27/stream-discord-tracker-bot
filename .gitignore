@@ -1,0 +1,5 @@
+.env
+node_modules/
+stream_tracker.db
+stream_tracker.db-shm
+stream_tracker.db-wal
